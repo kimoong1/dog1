@@ -16,7 +16,7 @@ const Header: React.FC<HeaderProps> = ({ dogName, photo }) => {
           ) : (
             <DogIcon className="w-10 h-10 text-rose-500" />
           )}
-          <span className="text-xl font-bold text-gray-800 ml-3">말티즈모여라!</span>
+          <span className="text-xl font-bold text-gray-800 ml-3">똥강아지모여라!</span>
         </div>
         <div className="text-right">
           <div className="text-sm text-gray-500">환영합니다</div>

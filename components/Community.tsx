@@ -16,7 +16,7 @@ const Community: React.FC = () => {
       <Card>
         <div className="text-center">
           <UsersIconGroup className="w-12 h-12 mx-auto text-rose-500 mb-2" />
-          <h2 className="text-xl font-semibold text-gray-800">말티즈만 모여라!</h2>
+          <h2 className="text-xl font-semibold text-gray-800">똥강아지모여라!</h2>
           <p className="text-gray-600 mt-1">다른 말티즈 견주들과 소통해보세요.</p>
         </div>
       </Card>

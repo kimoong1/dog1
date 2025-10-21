@@ -236,7 +236,7 @@ const Onboarding: React.FC<OnboardingProps> = ({ onSave }) => {
     <div className="p-6 h-full flex flex-col justify-center bg-stone-50">
       <div className="text-center mb-6">
         <DogIcon className="w-16 h-16 mx-auto text-rose-500" />
-        <h1 className="text-3xl font-extrabold text-gray-900 mt-4">말티즈모여라!</h1>
+        <h1 className="text-3xl font-extrabold text-gray-900 mt-4">똥강아지모여라!</h1>
         <p className="text-sm text-gray-500 mt-1">Made by 주현</p>
       </div>
       <div className="bg-white p-6 rounded-2xl shadow-lg">
